@@ -51,3 +51,7 @@ The local 4391 listener had already exited. Exact disposable `app/node_modules`,
 Retain source, originals, current package and review/delivery evidence for maintenance; recheck when superseded by an accepted update or owner retirement. Retain active remote stacks and current/recovery images under the installed current-plus-two/24-hour-grace policy; recheck on the next successful release/normal retention pass. No shared-host cleanup or configuration change was made.
 
 Menu prices remain the official site's published values. Weekly hours are sourced; holidays and the historical Google next-opening discrepancy remain unknown. Catering packages/minimums/lead times, an online ordering provider and a published email remain unverified. No sale, client approval, outreach or recipient download/opening is inferred.
+
+## December 22, 2026 hosting
+
+The Roost preview is https://galleriadeli-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.
